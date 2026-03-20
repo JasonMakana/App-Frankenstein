@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">First_App</string>
+    <string name="texto_1">My first mobile app</string>
+    <string name="texto_2">Developed by: Jason Alexander Zacarias Garcia</string>
+    <string name="descripcion">Image with various logos</string>
+    <string name="texto_3">A lot of text is placed here to test
+        how the screen moves and to see if it can be scrolled afterwards; since
+        if the LazyColumn is not implemented, the screen remains completely static,
+        resulting in a poor design if this action is not applied</string>
+    <string name="descrip_img1_row">Image for Row 1</string>
+    <string name="descrip_img2_row">Image for Row 2</string>
+    <string name="descrip_img3_row">Image for Row 3</string>
+    <string name="descrip_img4_row">Image for Row 4</string>
+    <string name="descrip_img5_row">Image for Row 5</string>
+    <string name="descrip_calender">Calendar</string>
+    <string name="menu_opt1">Profile</string>
+    <string name="menu_opt2">Setings</string>
+    <string name="menu_opt3">Feedback</string>
+    <string name="menu_opt4">Contacts</string>
+    <string name="menu_opt5">Exit</string>
+</resources>

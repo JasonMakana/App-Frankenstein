@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prima_App</string>
+    <string name="texto_1">La mia prima app mobile</string>
+    <string name="texto_2">Sviluppata da: Jason Alexander Zacarias Garcia</string>
+    <string name="descripcion">Immagine con vari loghi</string>
+    <string name="texto_3">Qui viene inserito molto testo per testare
+        come si muove lo schermo e vedere se è possibile scorrere in seguito, poiché se
+        non si applica il tema LazyColumn lo schermo rimane completamente statico,
+        quindi non si ottiene un buon design se non si applica quest\'azione</string>
+    <string name="descrip_img1_row">Immagine della Riga 1</string>
+    <string name="descrip_img2_row">Immagine della Riga 2</string>
+    <string name="descrip_img3_row">Immagine della Riga 3</string>
+    <string name="descrip_img4_row">Immagine della Riga 4</string>
+    <string name="descrip_img5_row">Immagine della Riga 5</string>
+    <string name="descrip_calender">Calendario</string>
+    <string name="menu_opt1">Profilo</string>
+    <string name="menu_opt2">Impostazioni</string>
+    <string name="menu_opt3">Feedback</string>
+    <string name="menu_opt4">Contatti</string>
+    <string name="menu_opt5">Esci</string>
+</resources>

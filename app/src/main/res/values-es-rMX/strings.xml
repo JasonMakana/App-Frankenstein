@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Primera_App</string>
+    <string name="texto_1">Mi primera app móvil</string>
+    <string name="texto_2">Desarrollada por: Jason Alexander Zacarias Garcia</string>
+    <string name="descripcion">Img con variedad de logos</string>
+    <string name="texto_3">Acá se pone mucho texto para probar
+        como es que se mueve la pantalla y ver si es que se puede escrolear después, ya que si
+        no se pone el tema del LazyColumn la papntalla se queda completamente estatica, así que
+        no se tiene un buen diseño si no se aplica esta acción</string>
+    <string name="descrip_img1_row">Img del Row 1</string>
+    <string name="descrip_img2_row">Img del Row 2</string>
+    <string name="descrip_img3_row">Img del Row 3</string>
+    <string name="descrip_img4_row">Img del Row 4</string>
+    <string name="descrip_img5_row">Img del Row 5</string>
+    <string name="descrip_calender">Calendario</string>
+    <string name="menu_opt1">Perfil</string>
+    <string name="menu_opt2">Ajustes</string>
+    <string name="menu_opt3">Comentarios</string>
+    <string name="menu_opt4">Contactos</string>
+    <string name="menu_opt5">Salir</string>
+</resources>
